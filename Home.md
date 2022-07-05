@@ -4,7 +4,7 @@ This wiki has the goal to persist knowledge in the architectural and development
 
 * [CI / CD Pipeline we use to continuously deploy our Solution](https://github.com/tpoth/accessible-planning-poker/wiki/CI-Pipeline)
 * Architectural Decision Process
-* Architectural Decision Records
+* [Architectural Decision Records](https://github.com/tpoth/accessible-planning-poker/wiki/Architectural-Decisions)
 * Technologie Stacks we could use in the future
 * Technologie Stack we are going to use right now
 * Protocols we could use in the future
